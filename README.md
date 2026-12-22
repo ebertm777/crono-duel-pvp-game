@@ -87,7 +87,7 @@ Nos modos solo, seus recordes ficam salvos no navegador, separados por combinaç
 
 <br><br>
 
-Achou um erro numa carta ou algo travou? [Conte aqui](https://github.com/ebertm777/-time-line-pvp-game/issues).
+Achou um erro numa carta ou algo travou? [Conte aqui](https://github.com/ebertm777/time-line-pvp-game/issues).
 
 <sub>O código do jogo é fechado. Este repositório é só a página de apresentação.<br>© 2026 Time Line PvP. Todos os direitos reservados.</sub>
 
