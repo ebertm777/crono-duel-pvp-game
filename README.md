@@ -65,7 +65,7 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 - 🔥 **Fogo no placar** de quem está a 3 cartas ou menos de vencer.
 - 🎲 **Um D20 por jogador** decide quem começa.
-- 🎭 **48 avatares** para escolher.
+- 🎭 **64 avatares** para escolher.
 - 📜 **Log da partida** com cada jogada. Fechado, ele pisca quando algo novo entra; o cadeado 🔒 o mantém aberto.
 - 🎺 **Sons próprios** para acerto, erro, começo da vez, vitória e derrota.
 - 🏆 **Troféu e medalhas** no fim.
@@ -106,6 +106,16 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.4.0: Deuses, feras e assombrações
+
+*23/12/2026*
+
+- 🎭 **16 avatares novos:** dragão, cobra naja, bode, ovelha, agente secreto, jacaré, sonolento, fantasma, caveira, gênio da lâmpada, professor, professora, Zeus, Poseidon, Afrodite e Hades. Agora são 64.
+- 🐦 **O pássaro gigante** agora se chama Zu.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.3.0: Salas abertas
 
 *23/12/2026*
@@ -115,9 +125,6 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 - 🔑 **Senha de 4 a 12 letras e números,** com espera de um minuto depois de cinco erros.
 - 🚫 **Remover jogador:** o anfitrião pode tirar alguém da sala de espera, e a pessoa não volta a ela.
 - 🎭 **Oito avatares novos:** mecânica, peixe, orc, vovô, vovó, goblin, cavalo e leão. Agora são 48.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.2.0: Estilos visuais e sons de fim
 

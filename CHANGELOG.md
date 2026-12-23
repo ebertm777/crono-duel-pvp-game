@@ -2,6 +2,13 @@
 
 O caminho do Time Line PvP, da versão mais nova à mais antiga.
 
+## 1.4.0: Deuses, feras e assombrações
+
+*23/12/2026*
+
+- 🎭 **16 avatares novos:** dragão, cobra naja, bode, ovelha, agente secreto, jacaré, sonolento, fantasma, caveira, gênio da lâmpada, professor, professora, Zeus, Poseidon, Afrodite e Hades. Agora são 64.
+- 🐦 **O pássaro gigante** agora se chama Zu.
+
 ## 1.3.0: Salas abertas
 
 *23/12/2026*
