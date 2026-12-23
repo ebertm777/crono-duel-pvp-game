@@ -2,6 +2,12 @@
 
 O caminho do Time Line PvP, da versão mais nova à mais antiga.
 
+## 1.5.0: O Olimpo
+
+*23/12/2026*
+
+- 🏛️ **8 avatares novos, todos deuses do Olimpo:** Hera, Atena, Apolo, Ártemis, Ares, Hermes, Hefesto e Dionísio. Agora são 72.
+
 ## 1.4.0: Deuses, feras e assombrações
 
 *23/12/2026*
