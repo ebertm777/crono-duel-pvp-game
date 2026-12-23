@@ -24,7 +24,7 @@ Um jogo de cartas para descobrir quem manja de história, de cinema, de games e 
 
 <br>
 
-<img src="docs/mesa.webp" alt="Mesa do jogo com sete cartas em ordem na linha do tempo, de 2600 a.C. a 1988" width="100%">
+<img src="docs/mesa.webp" alt="Mesa de uma partida online: a linha do tempo em ordem, o placar com avatares e fogo em volta de quem está perto de vencer" width="100%">
 
 ## 🎮 Como se joga
 
@@ -48,12 +48,35 @@ Quanto mais a linha cresce, menores ficam os espaços. E o relógio não espera.
 
 Nos modos solo, seus recordes ficam salvos no navegador, separados por combinação de temas.
 
+## 🎨 Quatro estilos, no claro e no escuro
+
+<img src="docs/estilos.webp" alt="A mesma mesa em quatro estilos: moderno claro, vintage claro, retrô escuro e futurista escuro" width="100%">
+
+O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso das cartas. O estilo e o claro ou escuro são escolhas separadas, então são **8 visuais**.
+
+| Estilo | ☀️ Claro | 🌙 Escuro |
+| :-- | :-- | :-- |
+| **Moderno** | Mesa branca | Mesa grafite |
+| **Vintage** | Papel antigo | Couro e lamparina |
+| **Retrô** | Console de mesa | Fliperama |
+| **Futurista** | Laboratório | Holograma |
+
+## ✨ Na mesa
+
+- 🔥 **Fogo no placar** de quem está a 3 cartas ou menos de vencer.
+- 🎲 **Um D20 por jogador** decide quem começa.
+- 🎭 **40 avatares** para escolher.
+- 📜 **Log da partida** com cada jogada. Fechado, ele pisca quando algo novo entra; o cadeado 🔒 o mantém aberto.
+- 🎺 **Sons próprios** para acerto, erro, começo da vez, vitória e derrota.
+- 🏆 **Troféu e medalhas** no fim.
+
 ## 🌐 Online com os amigos
 
 <img src="docs/celular.webp" alt="O jogo no celular, com a linha do tempo no meio e a mão embaixo" width="270" align="right">
 
 **Crie a sala, mande o link e jogue.** Ninguém precisa de conta, só de um apelido.
 
+- **Só tem o código?** Digite na tela inicial, em "Entrar numa sala".
 - **Cada um no seu aparelho**, no computador ou no celular.
 - **30, 60 ou 90 segundos por jogada.** Quem cria a sala escolhe.
 - **Tensão ao vivo:** você vê a carta do adversário andando pela linha, virada para baixo, até ele decidir.
@@ -76,6 +99,69 @@ Nos modos solo, seus recordes ficam salvos no navegador, separados por combinaç
 | 📖 Literatura | ⚠️ Desastres | 💡 Invenções do Dia a Dia | 📶 Internet e Redes Sociais |
 | 🎮 Videogames e Consoles | 🍴 Comidas e Bebidas | 🏆 Esportes | 👕 Moda e Comportamento |
 | 🎵 Música e Festivais | ✨ Animes e Mangás | 🎨 Arte e Monumentos | 🎉 Cultura Pop Global |
+
+---
+
+## 📋 O que mudou
+
+### 1.2.0: Estilos visuais e sons de fim
+
+*23/12/2026*
+
+- 🎨 **Três estilos novos:** vintage, retrô e futurista, além do moderno. Cada um tem versão clara e escura, escolhidas no botão da paleta.
+- 🔎 **Entrar pelo código:** a tela inicial procura a sala e avisa se ela não existe, está cheia ou já começou.
+- 🎺 **Sons de vitória e de derrota.** No online, cada jogador ouve o próprio resultado.
+- 🔒 **Log mais esperto:** a borda do botão pisca quando algo novo entra com ele fechado, e um cadeado o mantém aberto.
+- 🐛 **Correção:** a frase da última jogada terminava com dois pontos seguidos nas datas "a.C.".
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
+### 1.1.0: A mesa ganha vida
+
+*22/12/2026*
+
+- 🔥 **Fogo no placar** de quem está com 3 cartas ou menos na mão.
+- 🎭 **40 avatares,** sorteados sem repetir na mesa e com painel de escolha.
+- 🎲 **D20 para a ordem de jogo:** o maior número começa, e empates rolam de novo.
+- 📜 **Log da partida,** com jogador, hora e carta de cada jogada.
+- 📣 **Aviso de vez,** com som e faixa na tela.
+- 🏆 **Troféu animado e medalhas** no fim da partida.
+- 👑 **Coroa** para o anfitrião da sala.
+- ⏳ **30 segundos** para ver o resultado da votação dos temas.
+
+### 1.0.0: O jogo vai para a internet
+
+*22/12/2026*
+
+- 🌐 **Online com amigos:** salas de 2 a 4 jogadores, abertas por um link e sem cadastro.
+- 🗳️ **Votação de temas** com cada um no próprio aparelho.
+- 👀 **Carta do adversário ao vivo,** virada para baixo, andando pela linha do tempo.
+- 🔌 **Quedas e saídas:** quem cai pode voltar com a mesma mão, e quem sai não trava a partida.
+- 📱 **Mesa adaptada ao celular,** com os temas recolhidos num botão.
+- 🃏 **Leque de cartas** animado na tela inicial e arte própria na prévia do link.
+
+### 0.2.0: Mais cartas, sons e tempo
+
+*22/12/2026*
+
+- 🖼️ **Dois temas novos:** Arte e Monumentos e Cultura Pop Global. São 16 temas e 649 cartas.
+- ⏱️ **Tempo por jogada:** 30, 60 ou 90 segundos.
+- 🔊 **Sons** de acerto, erro, espaço da linha e tempo acabando.
+- 🂠 **Verso das cartas,** monte de compra na mesa e animação da carta comprada.
+- 📖 **Glossário** e etiqueta "circa" nas datas aproximadas.
+
+### 0.1.0: A primeira partida
+
+*21/12/2026*
+
+- 🎮 **Quatro modos num aparelho só:** Clássico, Clássico Solo, Sem Fim e Contra o Tempo.
+- 🗂️ **14 temas e 566 cartas,** com votação para escolher os da partida.
+- 🌗 **Tema claro e escuro.**
+- 🥇 **Recordes** dos modos solo salvos no navegador.
+- 🐛 **Correção:** títulos longos não cortam mais o ano da carta.
+
+</details>
 
 ---
 
