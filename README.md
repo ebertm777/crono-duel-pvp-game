@@ -106,6 +106,16 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.8.0: Apoie o jogo
+
+*23/12/2026*
+
+- 💚 **Doação via Pix:** o jogo continua totalmente grátis, e quem quiser ajudar encontra o QR Code e o código para copiar no fim da partida e no rodapé da tela inicial.
+- ✍️ **Créditos:** a tela inicial agora diz quem idealizou o jogo.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.7.0: Olimpo completo e povos do mundo
 
 *23/12/2026*
@@ -114,9 +124,6 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 - 🌎 **6 avatares de povos do mundo:** Tikúna, maia, asteca, romano, cherokee e árabe. Agora são 80.
 - 🎛️ **Mudar o jogo entre partidas:** de volta à sala, o anfitrião pode trocar o esquema de temas e o tempo por jogada, sem criar outra sala.
 - 🔄 **Recarga automática:** se o jogo abrir bem na hora de uma atualização e um arquivo faltar, ele avisa e tenta de novo sozinho, em vez de ficar com a tela vazia.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.6.1: Endereço novo
 

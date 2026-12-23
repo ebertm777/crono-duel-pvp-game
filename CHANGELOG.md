@@ -2,6 +2,13 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.8.0: Apoie o jogo
+
+*23/12/2026*
+
+- 💚 **Doação via Pix:** o jogo continua totalmente grátis, e quem quiser ajudar encontra o QR Code e o código para copiar no fim da partida e no rodapé da tela inicial.
+- ✍️ **Créditos:** a tela inicial agora diz quem idealizou o jogo.
+
 ## 1.7.0: Olimpo completo e povos do mundo
 
 *23/12/2026*
