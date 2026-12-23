@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://time-line-pvp.time-line-pvp.workers.dev">
+<a href="https://pvp.cronoduel.workers.dev">
   <img src="docs/banner.svg" alt="Crono Duel PvP: coloque cada evento no lugar certo da linha do tempo" width="100%">
 </a>
 
@@ -11,7 +11,7 @@ Um jogo de cartas para descobrir quem manja de história, de cinema, de games e 
 
 <br>
 
-<a href="https://time-line-pvp.time-line-pvp.workers.dev"><img src="https://img.shields.io/badge/▶_JOGAR_AGORA-7c3aed?style=for-the-badge" alt="Jogar agora" height="44"></a>
+<a href="https://pvp.cronoduel.workers.dev"><img src="https://img.shields.io/badge/▶_JOGAR_AGORA-7c3aed?style=for-the-badge" alt="Jogar agora" height="44"></a>
 
 <br>
 
@@ -106,14 +106,20 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.6.1: Endereço novo
+
+*23/12/2026*
+
+- 🔗 **O jogo mudou de endereço:** agora fica em [pvp.cronoduel.workers.dev](https://pvp.cronoduel.workers.dev). O link antigo não funciona mais. Recordes e preferências guardados no navegador recomeçam do zero.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.6.0: Nome novo
 
 *23/12/2026*
 
 - 🏷️ **O jogo agora se chama Crono Duel PvP.** Antes, era Time Line PvP. O verso das cartas, o título e as imagens mudaram junto.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.5.0: O Olimpo
 
@@ -200,7 +206,7 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 **Afinal: o sanduíche ou o selo?** A resposta está em alguma mesa.
 
-<a href="https://time-line-pvp.time-line-pvp.workers.dev"><img src="https://img.shields.io/badge/BORA_JOGAR-0ea5e9?style=for-the-badge" alt="Bora jogar" height="36"></a>
+<a href="https://pvp.cronoduel.workers.dev"><img src="https://img.shields.io/badge/BORA_JOGAR-0ea5e9?style=for-the-badge" alt="Bora jogar" height="36"></a>
 
 <br><br>
 

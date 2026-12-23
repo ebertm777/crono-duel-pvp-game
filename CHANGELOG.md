@@ -2,6 +2,12 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.6.1: Endereço novo
+
+*23/12/2026*
+
+- 🔗 **O jogo mudou de endereço:** agora fica em [pvp.cronoduel.workers.dev](https://pvp.cronoduel.workers.dev). O link antigo não funciona mais. Recordes e preferências guardados no navegador recomeçam do zero.
+
 ## 1.6.0: Nome novo
 
 *23/12/2026*
