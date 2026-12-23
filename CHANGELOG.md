@@ -2,6 +2,15 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.7.0: Olimpo completo e povos do mundo
+
+*23/12/2026*
+
+- 🏛️ **Deméter e Héstia** chegam para completar o Olimpo.
+- 🌎 **6 avatares de povos do mundo:** Tikúna, maia, asteca, romano, cherokee e árabe. Agora são 80.
+- 🎛️ **Mudar o jogo entre partidas:** de volta à sala, o anfitrião pode trocar o esquema de temas e o tempo por jogada, sem criar outra sala.
+- 🔄 **Recarga automática:** se o jogo abrir bem na hora de uma atualização e um arquivo faltar, ele avisa e tenta de novo sozinho, em vez de ficar com a tela vazia.
+
 ## 1.6.1: Endereço novo
 
 *23/12/2026*

@@ -65,7 +65,7 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 - 🔥 **Fogo no placar** de quem está a 3 cartas ou menos de vencer.
 - 🎲 **Um D20 por jogador** decide quem começa.
-- 🎭 **72 avatares** para escolher.
+- 🎭 **80 avatares** para escolher.
 - 📜 **Log da partida** com cada jogada. Fechado, ele pisca quando algo novo entra; o cadeado 🔒 o mantém aberto.
 - 🎺 **Sons próprios** para acerto, erro, começo da vez, vitória e derrota.
 - 🏆 **Troféu e medalhas** no fim.
@@ -106,14 +106,23 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.7.0: Olimpo completo e povos do mundo
+
+*23/12/2026*
+
+- 🏛️ **Deméter e Héstia** chegam para completar o Olimpo.
+- 🌎 **6 avatares de povos do mundo:** Tikúna, maia, asteca, romano, cherokee e árabe. Agora são 80.
+- 🎛️ **Mudar o jogo entre partidas:** de volta à sala, o anfitrião pode trocar o esquema de temas e o tempo por jogada, sem criar outra sala.
+- 🔄 **Recarga automática:** se o jogo abrir bem na hora de uma atualização e um arquivo faltar, ele avisa e tenta de novo sozinho, em vez de ficar com a tela vazia.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.6.1: Endereço novo
 
 *23/12/2026*
 
 - 🔗 **O jogo mudou de endereço:** agora fica em [pvp.cronoduel.workers.dev](https://pvp.cronoduel.workers.dev). O link antigo não funciona mais. Recordes e preferências guardados no navegador recomeçam do zero.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.6.0: Nome novo
 
