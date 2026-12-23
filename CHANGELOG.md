@@ -1,6 +1,12 @@
 # Changelog
 
-O caminho do Time Line PvP, da versão mais nova à mais antiga.
+O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
+
+## 1.6.0: Nome novo
+
+*23/12/2026*
+
+- 🏷️ **O jogo agora se chama Crono Duel PvP.** Antes, era Time Line PvP. O verso das cartas, o título e as imagens mudaram junto.
 
 ## 1.5.0: O Olimpo
 

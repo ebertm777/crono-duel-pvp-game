@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://time-line-pvp.time-line-pvp.workers.dev">
-  <img src="docs/banner.svg" alt="Time Line PvP: coloque cada evento no lugar certo da linha do tempo" width="100%">
+  <img src="docs/banner.svg" alt="Crono Duel PvP: coloque cada evento no lugar certo da linha do tempo" width="100%">
 </a>
 
 <br><br>
@@ -106,14 +106,20 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.6.0: Nome novo
+
+*23/12/2026*
+
+- 🏷️ **O jogo agora se chama Crono Duel PvP.** Antes, era Time Line PvP. O verso das cartas, o título e as imagens mudaram junto.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.5.0: O Olimpo
 
 *23/12/2026*
 
 - 🏛️ **8 avatares novos, todos deuses do Olimpo:** Hera, Atena, Apolo, Ártemis, Ares, Hermes, Hefesto e Dionísio. Agora são 72.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.4.0: Deuses, feras e assombrações
 
@@ -198,8 +204,8 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 <br><br>
 
-Achou um erro numa carta ou algo travou? [Conte aqui](https://github.com/ebertm777/time-line-pvp-game/issues).
+Achou um erro numa carta ou algo travou? [Conte aqui](https://github.com/ebertm777/crono-duel-pvp-game/issues).
 
-<sub>O código do jogo é fechado. Este repositório é só a página de apresentação.<br>© 2026 Time Line PvP. Todos os direitos reservados.</sub>
+<sub>O código do jogo é fechado. Este repositório é só a página de apresentação.<br>© 2026 Crono Duel PvP. Todos os direitos reservados.</sub>
 
 </div>
