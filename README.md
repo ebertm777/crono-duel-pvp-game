@@ -65,7 +65,7 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 - 🔥 **Fogo no placar** de quem está a 3 cartas ou menos de vencer.
 - 🎲 **Um D20 por jogador** decide quem começa.
-- 🎭 **40 avatares** para escolher.
+- 🎭 **48 avatares** para escolher.
 - 📜 **Log da partida** com cada jogada. Fechado, ele pisca quando algo novo entra; o cadeado 🔒 o mantém aberto.
 - 🎺 **Sons próprios** para acerto, erro, começo da vez, vitória e derrota.
 - 🏆 **Troféu e medalhas** no fim.
@@ -76,6 +76,8 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 **Crie a sala, mande o link e jogue.** Ninguém precisa de conta, só de um apelido.
 
+- **Sem convite?** A tela inicial mostra as salas esperando jogadores.
+- **Pública ou privada:** quem cria decide. A privada pede uma senha.
 - **Só tem o código?** Digite na tela inicial, em "Entrar numa sala".
 - **Cada um no seu aparelho**, no computador ou no celular.
 - **30, 60 ou 90 segundos por jogada.** Quem cria a sala escolhe.
@@ -104,6 +106,19 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.3.0: Salas abertas
+
+*23/12/2026*
+
+- 🚪 **Salas abertas na tela inicial:** a lista mostra, ao vivo, quem está esperando jogadores. Salas cheias ou que já começaram saem dela.
+- 🌍 **Salas públicas e privadas:** na pública, qualquer pessoa entra; a privada aparece com um cadeado e pede senha.
+- 🔑 **Senha de 4 a 12 letras e números,** com espera de um minuto depois de cinco erros.
+- 🚫 **Remover jogador:** o anfitrião pode tirar alguém da sala de espera, e a pessoa não volta a ela.
+- 🎭 **Oito avatares novos:** mecânica, peixe, orc, vovô, vovó, goblin, cavalo e leão. Agora são 48.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.2.0: Estilos visuais e sons de fim
 
 *23/12/2026*
@@ -113,9 +128,6 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 - 🎺 **Sons de vitória e de derrota.** No online, cada jogador ouve o próprio resultado.
 - 🔒 **Log mais esperto:** a borda do botão pisca quando algo novo entra com ele fechado, e um cadeado o mantém aberto.
 - 🐛 **Correção:** a frase da última jogada terminava com dois pontos seguidos nas datas "a.C.".
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.1.0: A mesa ganha vida
 

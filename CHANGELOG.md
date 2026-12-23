@@ -2,6 +2,16 @@
 
 O caminho do Time Line PvP, da versão mais nova à mais antiga.
 
+## 1.3.0: Salas abertas
+
+*23/12/2026*
+
+- 🚪 **Salas abertas na tela inicial:** a lista mostra, ao vivo, quem está esperando jogadores. Salas cheias ou que já começaram saem dela.
+- 🌍 **Salas públicas e privadas:** na pública, qualquer pessoa entra; a privada aparece com um cadeado e pede senha.
+- 🔑 **Senha de 4 a 12 letras e números,** com espera de um minuto depois de cinco erros.
+- 🚫 **Remover jogador:** o anfitrião pode tirar alguém da sala de espera, e a pessoa não volta a ela.
+- 🎭 **Oito avatares novos:** mecânica, peixe, orc, vovô, vovó, goblin, cavalo e leão. Agora são 48.
+
 ## 1.2.0: Estilos visuais e sons de fim
 
 *23/12/2026*
