@@ -69,6 +69,7 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 - 📜 **Log da partida** com cada jogada. Fechado, ele pisca quando algo novo entra; o cadeado 🔒 o mantém aberto.
 - 🎺 **Sons próprios** para acerto, erro, começo da vez, vitória e derrota.
 - 🏆 **Troféu e medalhas** no fim.
+- 🕰️ **Linha do tempo da partida** para rever no fim, com curiosidades, destaques e quem jogou cada carta.
 
 ## 🌐 Online com os amigos
 
@@ -106,15 +107,24 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.9.0: A história da partida
+
+*24/12/2026*
+
+- 🕰️ **Ver a linha do tempo:** no fim da partida, um botão abre a linha do tempo que vocês montaram. Clique numa carta para ler a curiosidade dela e ver quem a jogou.
+- ✨ **Destaques da partida:** a carta mais antiga, a mais recente, a jogada mais rápida, o encaixe mais apertado, a carta da vitória e o maior salto no tempo.
+- ❓ **Como Jogar:** um guia novo, ao lado do glossário, explica cada modo, a escolha dos temas e as regras de tempo, com demonstrações animadas. Lá também dá para conhecer os 16 temas.
+- 📜 **Log com entradas e saídas:** a partida online começa mostrando quem entrou na sala e quem saiu dela, antes da rolagem dos dados.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.8.0: Apoie o jogo
 
 *23/12/2026*
 
 - 💚 **Doação via Pix:** o jogo continua totalmente grátis, e quem quiser ajudar encontra o QR Code e o código para copiar no fim da partida e no rodapé da tela inicial.
-- ✍️ **Créditos:** a tela inicial agora diz quem idealizou o jogo.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
+- ✍️ **Créditos:** a tela inicial agora diz quem idealizou o jogo, Eber Macedo.
 
 ### 1.7.0: Olimpo completo e povos do mundo
 
@@ -228,6 +238,6 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 Achou um erro numa carta ou algo travou? [Conte aqui](https://github.com/ebertm777/crono-duel-pvp-game/issues).
 
-<sub>O código do jogo é fechado. Este repositório é só a página de apresentação.<br>© 2026 Crono Duel PvP. Todos os direitos reservados.</sub>
+<sub>O código do jogo é fechado. Este repositório é só a página de apresentação.<br>Idealizado por <b>Eber Macedo</b>.<br>© 2026 Crono Duel PvP. Todos os direitos reservados.</sub>
 
 </div>
