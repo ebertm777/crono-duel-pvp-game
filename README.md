@@ -15,7 +15,7 @@ Um jogo de cartas para descobrir quem manja de história, de cinema, de games e 
 
 <br>
 
-![649 cartas](https://img.shields.io/badge/649-cartas-38bdf8?style=flat-square&labelColor=1e1b4b)
+![697 cartas](https://img.shields.io/badge/697-cartas-38bdf8?style=flat-square&labelColor=1e1b4b)
 ![16 temas](https://img.shields.io/badge/16-temas-a78bfa?style=flat-square&labelColor=1e1b4b)
 ![1 a 4 jogadores](https://img.shields.io/badge/1_a_4-jogadores-34d399?style=flat-square&labelColor=1e1b4b)
 ![Grátis e sem cadastro](https://img.shields.io/badge/grátis-sem_cadastro-f43f5e?style=flat-square&labelColor=1e1b4b)
@@ -65,7 +65,7 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 - 🔥 **Fogo no placar** de quem está a 3 cartas ou menos de vencer.
 - 🎲 **Um D20 por jogador** decide quem começa.
-- 🎭 **80 avatares** para escolher.
+- 🎭 **82 avatares** para escolher.
 - 📜 **Log da partida** com cada jogada. Fechado, ele pisca quando algo novo entra; o cadeado 🔒 o mantém aberto.
 - 🎺 **Sons próprios** para acerto, erro, começo da vez, vitória e derrota.
 - 🏆 **Troféu e medalhas** no fim.
@@ -107,6 +107,16 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.10.0: Expansão de cartas
+
+*24/12/2026*
+
+- 🃏 **48 cartas novas:** cada um dos 16 temas ganhou mais 3. Agora são 697.
+- 💃 **2 avatares novos:** dançarina e roqueiro. Agora são 82.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.9.0: A história da partida
 
 *24/12/2026*
@@ -115,9 +125,6 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 - ✨ **Destaques da partida:** a carta mais antiga, a mais recente, a jogada mais rápida, o encaixe mais apertado, a carta da vitória e o maior salto no tempo.
 - ❓ **Como Jogar:** um guia novo, ao lado do glossário, explica cada modo, a escolha dos temas e as regras de tempo, com demonstrações animadas. Lá também dá para conhecer os 16 temas.
 - 📜 **Log com entradas e saídas:** a partida online começa mostrando quem entrou na sala e quem saiu dela, antes da rolagem dos dados.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.8.0: Apoie o jogo
 

@@ -2,6 +2,13 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.10.0: Expansão de cartas
+
+*24/12/2026*
+
+- 🃏 **48 cartas novas:** cada um dos 16 temas ganhou mais 3. Agora são 697.
+- 💃 **2 avatares novos:** dançarina e roqueiro. Agora são 82.
+
 ## 1.9.0: A história da partida
 
 *24/12/2026*
