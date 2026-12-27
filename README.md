@@ -111,6 +111,15 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.14.0: Apelidos com respeito
+
+*27/12/2026*
+
+- 🛡️ **Filtro de apelidos:** a sala online recusa apelidos racistas, preconceituosos ou com palavrões, mesmo disfarçados com números, símbolos ou letras separadas. Basta escolher outro para entrar.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.13.0: Sala parada fecha sozinha
 
 *27/12/2026*
@@ -118,9 +127,6 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 - ⌛ **Sala parada:** fora da partida, a sala em que ninguém mexe por 20 minutos fecha para todos. Antes disso, um aviso com som aparece a cada 5 minutos, e basta clicar em Continuar aqui para mantê-la aberta.
 - 🦏 **2 avatares novos:** rinoceronte e zumbi. Agora são 91.
 - 🎴 **Ícone novo:** a aba do navegador agora mostra o nosso leque de cartas.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.12.1: Casa própria
 

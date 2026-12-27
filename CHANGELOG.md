@@ -2,6 +2,12 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.14.0: Apelidos com respeito
+
+*27/12/2026*
+
+- 🛡️ **Filtro de apelidos:** a sala online recusa apelidos racistas, preconceituosos ou com palavrões, mesmo disfarçados com números, símbolos ou letras separadas. Basta escolher outro para entrar.
+
 ## 1.13.0: Sala parada fecha sozinha
 
 *27/12/2026*
