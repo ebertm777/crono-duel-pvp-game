@@ -67,9 +67,9 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 - 🔥 **Fogo no placar** de quem está a 3 cartas ou menos de vencer.
 - 🎲 **Um D20 por jogador** decide quem começa.
-- 🎭 **86 avatares** para escolher.
+- 🎭 **89 avatares** para escolher.
 - 📜 **Log da partida** com cada jogada. Fechado, ele pisca quando algo novo entra; o cadeado 🔒 o mantém aberto.
-- 🎺 **Sons próprios** para acerto, erro, começo da vez, vitória e derrota.
+- 🎵 **Música suave na mesa** e sons próprios para acerto, erro, começo da vez, vitória e derrota. Dá para desligar só a música ou tudo.
 - 🏆 **Troféu e medalhas** no fim.
 - 🕰️ **Linha do tempo da partida** para rever no fim, com curiosidades, destaques e quem jogou cada carta.
 
@@ -111,6 +111,18 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.12.0: Ninguém escapa do caos
+
+*27/12/2026*
+
+- 🌧️ <img src="docs/chaos.svg" alt="CHAOS!" height="22" align="top"> **Modo Caótico mais justo:** quem esvaziou a mão e espera o fim da rodada agora também compra com a Chuva, a Tempestade e a Praga, e volta para o jogo. O Escudo ainda protege.
+- 🎵 **Música na mesa:** uma trilha suave acompanha a partida, com uma batida por segundo, como um relógio calmo.
+- 🔊 **Controle de som:** o botão agora abre três opções: música e efeitos, só efeitos ou sem som.
+- 🧁 **3 avatares novos:** docinho, pomba e candelabro. Agora são 89.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.11.0: Sobrevivência em grupo e Modo Caótico <img src="docs/chaos.svg" alt="CHAOS!" height="22" align="top">
 
 *27/12/2026*
@@ -125,9 +137,6 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 - 🎭 **Avatar antes de entrar:** quem cria a sala online, ou entra nela, já escolhe o avatar junto com o apelido.
 - ▶️ **Guia mais claro:** no Como Jogar, a barra de cada passo enche aos poucos e mostra quanto falta para o próximo.
 - 🔎 **Datas conferidas:** as 48 cartas da última expansão foram checadas, e nenhum ano mudou. Duas curiosidades ficaram mais exatas.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.10.0: Expansão de cartas
 

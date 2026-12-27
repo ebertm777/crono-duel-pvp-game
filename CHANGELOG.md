@@ -2,6 +2,15 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.12.0: Ninguém escapa do caos
+
+*27/12/2026*
+
+- 🌧️ **Caos mais justo:** quem esvaziou a mão e espera o fim da rodada agora também compra com a Chuva, a Tempestade e a Praga, e volta para o jogo. O Escudo ainda protege.
+- 🎵 **Música na mesa:** uma trilha suave acompanha a partida, com uma batida por segundo, como um relógio calmo.
+- 🔊 **Controle de som:** o botão agora abre três opções: música e efeitos, só efeitos ou sem som.
+- 🧁 **3 avatares novos:** docinho, pomba e candelabro. Agora são 89.
+
 ## 1.11.0: Sobrevivência em grupo e Modo Caótico
 
 *27/12/2026*
