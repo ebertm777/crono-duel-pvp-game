@@ -2,6 +2,21 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.11.0: Sobrevivência em grupo e Modo Caótico
+
+*27/12/2026*
+
+- ♾️ **Sem Fim em Grupo:** cada um tem 5 vidas, e a mão é reposta a cada acerto. No 5º erro, você sai da disputa e assiste. Vence quem sobrar.
+- ⏱️ **Contra o Tempo em Grupo:** 5 vidas e um relógio de 2 minutos para cada um, que só corre na própria vez. Cada acerto soma 5 segundos, e quem zera sai da disputa.
+- 💀 **Modo Caótico:** na sala online, o anfitrião liga a chave da caveira, e a partida ganha 10 cartas do caos. Acertos seguidos dão cartas de ajuda, e erros seguidos dão ataques contra os oponentes.
+- 🟣 **Botão da caveira:** suas cartas do caos ficam num botão no canto da mesa. Abra, clique na carta e confirme para jogar.
+- 🤝 **Desempate:** se os últimos caem na mesma rodada, eles jogam uma rodada extra, com uma carta cada.
+- 🌐 **Online e no mesmo aparelho:** na sala, o anfitrião pode trocar o modo entre uma partida e outra.
+- 🐼 **4 avatares novos:** inuíte, panda, bailarina e barata. Agora são 86.
+- 🎭 **Avatar antes de entrar:** quem cria a sala online, ou entra nela, já escolhe o avatar junto com o apelido.
+- ▶️ **Guia mais claro:** no Como Jogar, a barra de cada passo enche aos poucos e mostra quanto falta para o próximo.
+- 🔎 **Datas conferidas:** as 48 cartas da última expansão foram checadas, e nenhum ano mudou. Duas curiosidades ficaram mais exatas.
+
 ## 1.10.0: Expansão de cartas
 
 *24/12/2026*

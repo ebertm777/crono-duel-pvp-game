@@ -42,6 +42,8 @@ Quanto mais a linha cresce, menores ficam os espaços. E o relógio não espera.
 | Modo | Jogadores | Desafio |
 | :-- | :-: | :-- |
 | ⚔️ **Clássico** | 2 a 4 | Esvazie a mão antes dos outros. |
+| ♾️ **Sem Fim em Grupo** | 2 a 4 | 5 vidas para cada um. Vence quem sobrar. |
+| ⏱️ **Contra o Tempo em Grupo** | 2 a 4 | 5 vidas e 2 minutos para cada um, com o relógio correndo só na sua vez. |
 | 🧠 **Clássico Solo** | 1 | Livre-se das 6 cartas antes do 5º erro. |
 | ♾️ **Sem Fim** | 1 | Faça a maior linha do tempo que conseguir antes do 5º erro. |
 | ⏱️ **Contra o Tempo** | 1 | 2 minutos no relógio e +5 s a cada acerto. |
@@ -65,7 +67,7 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 - 🔥 **Fogo no placar** de quem está a 3 cartas ou menos de vencer.
 - 🎲 **Um D20 por jogador** decide quem começa.
-- 🎭 **82 avatares** para escolher.
+- 🎭 **86 avatares** para escolher.
 - 📜 **Log da partida** com cada jogada. Fechado, ele pisca quando algo novo entra; o cadeado 🔒 o mantém aberto.
 - 🎺 **Sons próprios** para acerto, erro, começo da vez, vitória e derrota.
 - 🏆 **Troféu e medalhas** no fim.
@@ -81,7 +83,9 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 - **Pública ou privada:** quem cria decide. A privada pede uma senha.
 - **Só tem o código?** Digite na tela inicial, em "Entrar numa sala".
 - **Cada um no seu aparelho**, no computador ou no celular.
-- **30, 60 ou 90 segundos por jogada.** Quem cria a sala escolhe.
+- <img src="docs/chaos.svg" alt="CHAOS!" height="22" align="top"> **Modo Caótico:** uma opção da sala online, com cartas de ajuda e de ataque ganhas por acertos ou erros seguidos.
+- **Três modos em grupo:** Clássico, Sem Fim e Contra o Tempo. Dá para trocar entre partidas.
+- **30, 60 ou 90 segundos por jogada.** Quem cria a sala escolhe. No Contra o Tempo, cada um tem o próprio relógio.
 - **Tensão ao vivo:** você vê a carta do adversário andando pela linha, virada para baixo, até ele decidir.
 - **Caiu a conexão?** Volte para a partida com a mesma mão.
 - **Sem espiar:** o servidor é o juiz e só manda o ano depois da jogada.
@@ -107,15 +111,30 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.11.0: Sobrevivência em grupo e Modo Caótico <img src="docs/chaos.svg" alt="CHAOS!" height="22" align="top">
+
+*27/12/2026*
+
+- ♾️ **Sem Fim em Grupo:** cada um tem 5 vidas, e a mão é reposta a cada acerto. No 5º erro, você sai da disputa e assiste. Vence quem sobrar.
+- ⏱️ **Contra o Tempo em Grupo:** 5 vidas e um relógio de 2 minutos para cada um, que só corre na própria vez. Cada acerto soma 5 segundos, e quem zera sai da disputa.
+- 💀 <img src="docs/chaos.svg" alt="CHAOS!" height="22" align="top"> **Modo Caótico:** na sala online, o anfitrião liga a chave da caveira, e a partida ganha 10 cartas do caos. Acertos seguidos dão cartas de ajuda, e erros seguidos dão ataques contra os oponentes.
+- 🟣 **Botão da caveira:** suas cartas do caos ficam num botão no canto da mesa. Abra, clique na carta e confirme para jogar.
+- 🤝 **Desempate:** se os últimos caem na mesma rodada, eles jogam uma rodada extra, com uma carta cada.
+- 🌐 **Online e no mesmo aparelho:** na sala, o anfitrião pode trocar o modo entre uma partida e outra.
+- 🐼 **4 avatares novos:** inuíte, panda, bailarina e barata. Agora são 86.
+- 🎭 **Avatar antes de entrar:** quem cria a sala online, ou entra nela, já escolhe o avatar junto com o apelido.
+- ▶️ **Guia mais claro:** no Como Jogar, a barra de cada passo enche aos poucos e mostra quanto falta para o próximo.
+- 🔎 **Datas conferidas:** as 48 cartas da última expansão foram checadas, e nenhum ano mudou. Duas curiosidades ficaram mais exatas.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.10.0: Expansão de cartas
 
 *24/12/2026*
 
 - 🃏 **48 cartas novas:** cada um dos 16 temas ganhou mais 3. Agora são 697.
 - 💃 **2 avatares novos:** dançarina e roqueiro. Agora são 82.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.9.0: A história da partida
 
