@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://pvp.cronoduel.workers.dev">
+<a href="https://cronoduel.com">
   <img src="docs/banner.svg" alt="Crono Duel PvP: coloque cada evento no lugar certo da linha do tempo" width="100%">
 </a>
 
@@ -11,7 +11,7 @@ Um jogo de cartas para descobrir quem manja de história, de cinema, de games e 
 
 <br>
 
-<a href="https://pvp.cronoduel.workers.dev"><img src="https://img.shields.io/badge/▶_JOGAR_AGORA-7c3aed?style=for-the-badge" alt="Jogar agora" height="44"></a>
+<a href="https://cronoduel.com"><img src="https://img.shields.io/badge/▶_JOGAR_AGORA-7c3aed?style=for-the-badge" alt="Jogar agora" height="44"></a>
 
 <br>
 
@@ -111,6 +111,15 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.12.1: Casa própria
+
+*27/12/2026*
+
+- 🏠 **Endereço próprio:** o jogo agora mora em [cronoduel.com](https://cronoduel.com). O link antigo continua funcionando, e as salas são as mesmas nos dois. Recordes e preferências ficam guardados em cada endereço, então no novo eles começam do zero.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.12.0: Ninguém escapa do caos
 
 *27/12/2026*
@@ -119,9 +128,6 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 - 🎵 **Música na mesa:** uma trilha suave acompanha a partida, com uma batida por segundo, como um relógio calmo.
 - 🔊 **Controle de som:** o botão agora abre três opções: música e efeitos, só efeitos ou sem som.
 - 🧁 **3 avatares novos:** docinho, pomba e candelabro. Agora são 89.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.11.0: Sobrevivência em grupo e Modo Caótico <img src="docs/chaos.svg" alt="CHAOS!" height="22" align="top">
 
@@ -267,7 +273,7 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 **Afinal: o sanduíche ou o selo?** A resposta está em alguma mesa.
 
-<a href="https://pvp.cronoduel.workers.dev"><img src="https://img.shields.io/badge/BORA_JOGAR-0ea5e9?style=for-the-badge" alt="Bora jogar" height="36"></a>
+<a href="https://cronoduel.com"><img src="https://img.shields.io/badge/BORA_JOGAR-0ea5e9?style=for-the-badge" alt="Bora jogar" height="36"></a>
 
 <br><br>
 

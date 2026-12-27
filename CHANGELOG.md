@@ -2,6 +2,12 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.12.1: Casa própria
+
+*27/12/2026*
+
+- 🏠 **Endereço próprio:** o jogo agora mora em [cronoduel.com](https://cronoduel.com). O link antigo continua funcionando, e as salas são as mesmas nos dois. Recordes e preferências ficam guardados em cada endereço, então no novo eles começam do zero.
+
 ## 1.12.0: Ninguém escapa do caos
 
 *27/12/2026*
