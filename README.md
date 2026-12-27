@@ -67,7 +67,7 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 - 🔥 **Fogo no placar** de quem está a 3 cartas ou menos de vencer.
 - 🎲 **Um D20 por jogador** decide quem começa.
-- 🎭 **89 avatares** para escolher.
+- 🎭 **91 avatares** para escolher.
 - 📜 **Log da partida** com cada jogada. Fechado, ele pisca quando algo novo entra; o cadeado 🔒 o mantém aberto.
 - 🎵 **Música suave na mesa** e sons próprios para acerto, erro, começo da vez, vitória e derrota. Dá para desligar só a música ou tudo.
 - 🏆 **Troféu e medalhas** no fim.
@@ -111,14 +111,22 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.13.0: Sala parada fecha sozinha
+
+*27/12/2026*
+
+- ⌛ **Sala parada:** fora da partida, a sala em que ninguém mexe por 20 minutos fecha para todos. Antes disso, um aviso com som aparece a cada 5 minutos, e basta clicar em Continuar aqui para mantê-la aberta.
+- 🦏 **2 avatares novos:** rinoceronte e zumbi. Agora são 91.
+- 🎴 **Ícone novo:** a aba do navegador agora mostra o nosso leque de cartas.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.12.1: Casa própria
 
 *27/12/2026*
 
 - 🏠 **Endereço próprio:** o jogo agora mora em [cronoduel.com](https://cronoduel.com). O link antigo continua funcionando, e as salas são as mesmas nos dois. Recordes e preferências ficam guardados em cada endereço, então no novo eles começam do zero.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.12.0: Ninguém escapa do caos
 

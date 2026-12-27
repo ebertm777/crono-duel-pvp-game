@@ -2,6 +2,14 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.13.0: Sala parada fecha sozinha
+
+*27/12/2026*
+
+- ⌛ **Sala parada:** fora da partida, a sala em que ninguém mexe por 20 minutos fecha para todos. Antes disso, um aviso com som aparece a cada 5 minutos, e basta clicar em Continuar aqui para mantê-la aberta.
+- 🦏 **2 avatares novos:** rinoceronte e zumbi. Agora são 91.
+- 🎴 **Ícone novo:** a aba do navegador agora mostra o nosso leque de cartas.
+
 ## 1.12.1: Casa própria
 
 *27/12/2026*
