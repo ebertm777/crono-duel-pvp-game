@@ -79,7 +79,7 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 **Crie a sala, mande o link e jogue.** Ninguém precisa de conta, só de um apelido.
 
-- **Sem convite?** A tela inicial mostra as salas esperando jogadores.
+- **Sem convite?** A tela inicial mostra as salas esperando jogadores e quantas partidas já rolaram no dia.
 - **Pública ou privada:** quem cria decide. A privada pede uma senha.
 - **Só tem o código?** Digite na tela inicial, em "Entrar numa sala".
 - **Cada um no seu aparelho**, no computador ou no celular.
@@ -111,14 +111,21 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.15.0: Salas em andamento
+
+*28/12/2026*
+
+- 👀 **Salas em andamento:** a tela inicial mostra, ao vivo, as partidas que estão acontecendo, com o anfitrião, o modo de jogo e o fogo roxo de quem está no Modo Caótico.
+- 📊 **Partidas online hoje:** logo ali, quantas partidas online já começaram no dia, somando todas as salas. A conta recomeça à meia-noite de Brasília.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.14.0: Apelidos com respeito
 
 *27/12/2026*
 
 - 🛡️ **Filtro de apelidos:** a sala online recusa apelidos racistas, preconceituosos ou com palavrões, mesmo disfarçados com números, símbolos ou letras separadas. Basta escolher outro para entrar.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.13.0: Sala parada fecha sozinha
 
