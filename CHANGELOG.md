@@ -2,6 +2,12 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.15.1: Versão à vista
+
+*29/12/2026*
+
+- 🏷️ **Versão na tela inicial:** o número da versão do jogo agora aparece no canto inferior direito.
+
 ## 1.15.0: Salas em andamento
 
 *28/12/2026*
