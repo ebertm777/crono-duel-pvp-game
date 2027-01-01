@@ -111,14 +111,20 @@ O botão da paleta 🎨 muda a cara do jogo inteiro: cores, letra, fundo e verso
 
 ## 📋 O que mudou
 
+### 1.16.0: Sobre o jogo
+
+*01/01/2027*
+
+- 🎴 **Sobre o jogo:** um botão novo, ao lado da versão, conta como é o jogo, de onde veio a inspiração e o que ele traz de próprio, com uma partida de demonstração que se joga sozinha na mesa de verdade.
+
+<details>
+<summary><b>Ver versões anteriores</b></summary>
+
 ### 1.15.1: Versão à vista
 
 *29/12/2026*
 
 - 🏷️ **Versão na tela inicial:** o número da versão do jogo agora aparece no canto inferior direito.
-
-<details>
-<summary><b>Ver versões anteriores</b></summary>
 
 ### 1.15.0: Salas em andamento
 

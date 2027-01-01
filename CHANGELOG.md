@@ -2,6 +2,12 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.16.0: Sobre o jogo
+
+*01/01/2027*
+
+- 🎴 **Sobre o jogo:** um botão novo, ao lado da versão, conta como é o jogo, de onde veio a inspiração e o que ele traz de próprio, com uma partida de demonstração que se joga sozinha na mesa de verdade.
+
 ## 1.15.1: Versão à vista
 
 *29/12/2026*
