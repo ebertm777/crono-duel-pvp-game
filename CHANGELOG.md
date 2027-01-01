@@ -2,6 +2,13 @@
 
 O caminho do Crono Duel PvP, da versão mais nova à mais antiga.
 
+## 1.17.0: Aprenda jogando
+
+*01/01/2027*
+
+- 🎓 **Primeira partida guiada:** a tela inicial convida quem é novo a aprender jogando, em 30 segundos. São poucas cartas na mesa de verdade, com um balão que explica cada momento e sem relógio. Dá para pular quando quiser e repetir pelo Como Jogar.
+- 🎚️ **Barras de rolagem com a nossa cara:** todas ganharam as cores da linha do tempo e acompanham o estilo visual escolhido.
+
 ## 1.16.0: Sobre o jogo
 
 *01/01/2027*
